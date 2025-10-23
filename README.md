@@ -3,8 +3,7 @@
 ### Conventional Commit
 
 <div align="justify">
-
-╔═════════════════════════════════════════════════╗
+ 
 
 **¿Que es?**
  <br>
@@ -19,21 +18,30 @@ en términos practicos es algo así:
 
 `docs(readme): actualizar instrucciones de instalación.`
 <br>
-
 **¿Por qué es importante?**
 <br>
+
 1. Estandariza el historial de cambios.
 <br>
+
 - Todos los commits tienen una estructura clara y comprensible.
 <br>
+
 2. Facilita la colaboración.
 <br>
+
 - Cualquier desarrollador puede entender rápidamente qué se cambió y por qué.
 <br>
+
 3. Mejora la trazabilidad del proyecto.
 <br>
+
 - Es más fácil seguir la evolución del software y entender el contexto de cada cambio.
+<br>
+
 4. permite  automatizar.
+<br>
+
 - Herramientas como `semantic-release` o `commitlint` pueden generar automáticamente:
     + Versiones (1.0.1, 1.1.0, etc.)
 
@@ -48,4 +56,5 @@ en términos practicos es algo así:
               .' '.  T        elsilla
              :  *  :_|
               '._.'   L --> 
-╚═════════════════════════════════════════════════╝
+
+
